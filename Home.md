@@ -14,7 +14,7 @@ ARMコアを内蔵し、Linux が普通に使える FPGA ボード [Avnet Ultra9
  * [はじめてのUltra96　　FPGAのはじめかた(2018～2021年版)](https://qiita.com/basaro_k/items/357670af9c7d1b2e4eaf)
  * [はじめてのUltra96 必要なもの](https://qiita.com/basaro_k/items/e5654a0061883afea889)
 
-## GPU版
+## [GPU版](GPU_version)
 機械学習用にPCを組み立てた。(2019/01/01)
  
  | 部品名       | メーカーと型番              |
