@@ -44,5 +44,5 @@ docker hub にあるコンテナを pull して、実行できることは確認
 手元にある参考書籍は以下の3冊。現時点(2019/01/04)で、一通り読んだのは最初の1冊のみ。
  * [ゼロから作るDeep Learning ―Pythonで学ぶディープラーニングの理論と実装](https://www.amazon.co.jp/dp/4873117585/ref=asc_df_48731175852561457/)
  * [ゼロから作るDeep Learning ❷ ―自然言語処理編](https://www.amazon.co.jp/ゼロから作るDeep-Learning-―自然言語処理編-斎藤-康毅/dp/4873118360/)
- * []()
+ * [scikit-learnとTensorFlowによる実践機械学習](https://www.amazon.co.jp/scikit-learnとTensorFlowによる実践機械学習-Aurélien-Géron/dp/4873118344/)
 
