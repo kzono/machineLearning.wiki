@@ -1,6 +1,20 @@
 機械学習、DeepLearning について、勉強したことを記録するためにリポジトリを作成した。(2018/12/13)
 
 # 開発環境
+DeepLearningの開発環境として、3通りある。
+ 1. CPUを使って積和演算する
+ 1. GPUを使って積和演算する
+ 1. FPGA を使って積和演算する
+
+処理速度的には CPU << GPU,FPGA らしい。GPUとFPGA ではどちらが速いか、ケースバイケースらしい。これを実際に比較してみたい。
+
+## FPGA版
+ARMコアを内蔵し、Linux が普通に使える FPGA ボード [Avnet Ultra96](https://www.avnet.com/shop/japan/products/avnet-engineering-services/aes-ultra96-g-3074457345636060700/) を使用する。
+ * AVNET [Ultra96開発ボードでXilinx Zynq UltraScale+ MPSoCを手軽に評価](https://www.avnet.com/wps/portal/japan/products/product-highlights/ultra96/)
+ * []()
+ * []()
+
+## GPU版
 機械学習用にPCを組み立てた。(2019/01/01)
  
  | 部品名       | メーカーと型番              |
