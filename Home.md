@@ -11,8 +11,8 @@ DeepLearningの開発環境として、3通りある。
 ## FPGA版
 ARMコアを内蔵し、Linux が普通に使える FPGA ボード [Avnet Ultra96](https://www.avnet.com/shop/japan/products/avnet-engineering-services/aes-ultra96-g-3074457345636060700/) を使用する。
  * AVNET [Ultra96開発ボードでXilinx Zynq UltraScale+ MPSoCを手軽に評価](https://www.avnet.com/wps/portal/japan/products/product-highlights/ultra96/)
- * []()
- * []()
+ * [はじめてのUltra96　　FPGAのはじめかた(2018～2021年版)](https://qiita.com/basaro_k/items/357670af9c7d1b2e4eaf)
+ * [はじめてのUltra96 必要なもの](https://qiita.com/basaro_k/items/e5654a0061883afea889)
 
 ## GPU版
 機械学習用にPCを組み立てた。(2019/01/01)
