@@ -4,6 +4,7 @@ Welcome to the machineLearning wiki!
 # 開発環境
 機械学習用にPCを組み立てた。(2019/01/01)
  
+ | 部品名       | メーカーと型番              |
  |:-----------:|:--------------------------:|
  | CPU         | AMD Ryzen threadripper 2050 |
  | motherboard | ASRock Taich X399           |
