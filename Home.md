@@ -8,7 +8,7 @@ DeepLearningの開発環境として、3通りある。
 
 処理速度的には CPU << GPU,FPGA らしい。GPUとFPGA ではどちらが速いか、ケースバイケースらしい。これを実際に比較してみたい。
 
-## FPGA版
+## [FPGA版](FPGA_ver)
 ARMコアを内蔵し、Linux が普通に使える FPGA ボード [Avnet Ultra96](https://www.avnet.com/shop/japan/products/avnet-engineering-services/aes-ultra96-g-3074457345636060700/) を使用する。
  * AVNET [Ultra96開発ボードでXilinx Zynq UltraScale+ MPSoCを手軽に評価](https://www.avnet.com/wps/portal/japan/products/product-highlights/ultra96/)
  * [はじめてのUltra96　　FPGAのはじめかた(2018～2021年版)](https://qiita.com/basaro_k/items/357670af9c7d1b2e4eaf)
