@@ -21,7 +21,7 @@ ARMコアを内蔵し、Linux が普通に使える FPGA ボード [Avnet Ultra9
  |:-----------:|:--------------------------:|
  | CPU         | AMD Ryzen threadripper 2050 |
  | motherboard | ASRock Taich X399           |
- | memmory     | Crusial DDR4 2666 8GB x 4枚 |
+ | memory      | Crusial DDR4 2666 8GB x 4枚 |
  | Graphicboard| NVIDIA RTX2080              |
  | strage      | SUMSONG M.2 SSD 860 EVO 1TB |
  | strage      | HGST HDD 4TB                |
