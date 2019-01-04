@@ -18,10 +18,10 @@ Welcome to the machineLearning wiki!
 # DeepLearning 用のフレームワーク
 
 DeepLearning にはいろいろなフレームワークがあるらしい。
-* Tensorflow
+* [Tensorflow](https://www.tensorflow.org/)
 * [Keras](https://keras.io/ja/)
-* pytorch
-* chainer
+* [pytorch](https://pytorch.org/)
+* [chainer](https://chainer.org/)
 
 Keras は Tensorflow や chainer などのラッパーとして機能するらしい。
 まずは、一番人気の Tensorflow + Keras な環境を構築する。
