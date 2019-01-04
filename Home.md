@@ -33,8 +33,8 @@ Keras は Tensorflow や chainer などのラッパーとして機能するら�
 nvidia-docker2 というものもあり、これを使うと、通常の docker とシームレスに使えるらしい。
 
 参考URL
-*[Ubuntu 18.04 に NVIDIA Docker 環境構築 (2018年秋)](https://qiita.com/hoto17296/items/80ba9c23416991757ab7)
-*[Ubuntu (GeForce)× Nvidia-docker2 で Keras(Tensorflow-gpu) の環境構築](https://qiita.com/zentaro/items/d23e4cfd339d7040b5d7)
-*[Dockerの使い方が散らばり過ぎているので一括でまとめた](https://www.mikunimaru.com/entry/Docker)
-*[コンテナを使ったGPUディープラーニング環境の構築](https://qiita.com/asasaki/items/e905f01e598554c5aed2#tensorflow%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A%E3%81%AE%E8%B5%B7%E5%8B%95)
+ * [Ubuntu 18.04 に NVIDIA Docker 環境構築 (2018年秋)](https://qiita.com/hoto17296/items/80ba9c23416991757ab7)
+ * [Ubuntu (GeForce)× Nvidia-docker2 で Keras(Tensorflow-gpu) の環境構築](https://qiita.com/zentaro/items/d23e4cfd339d7040b5d7)
+ * [Dockerの使い方が散らばり過ぎているので一括でまとめた](https://www.mikunimaru.com/entry/Docker)
+ * [コンテナを使ったGPUディープラーニング環境の構築](https://qiita.com/asasaki/items/e905f01e598554c5aed2#tensorflow%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A%E3%81%AE%E8%B5%B7%E5%8B%95)
 
