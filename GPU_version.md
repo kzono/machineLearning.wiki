@@ -11,3 +11,9 @@ nvidia-docker2 というものもあり、これを使うと、通常の docker 
 
 ## Tensorflow で MNIST なコンテナ
 docker hub にあるコンテナを pull して、実行できることは確認できた。
+
+# エッジ側で使えるDL用ライブラリ
+CPU向けライブラリとして
+ * [sony の nnabla](https://nnabla.org/ja/)
+ * [Google の Raspberry Pi 向け Tensorflow](https://www.tensorflow.org/install/)
+がある。
