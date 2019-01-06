@@ -26,7 +26,7 @@ ARMコアを内蔵し、Linux が普通に使える FPGA ボード [Avnet Ultra9
  | strage      | SUMSONG M.2 SSD 860 EVO 1TB |
  | strage      | HGST HDD 4TB                |
  | 電源        | Seasonic 1000               |
- | ケース      |                             |
+ | ケース      | fractal design, Define R6 USB-C |
 
 # DeepLearning 用のフレームワーク
 
