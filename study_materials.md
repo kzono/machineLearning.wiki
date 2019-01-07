@@ -12,6 +12,39 @@
  1. [scikit-learnとTensorFlowによる実践機械学習](https://www.amazon.co.jp/scikit-learnとTensorFlowによる実践機械学習-Aurélien-Géron/dp/4873118344/)
     1. [書籍関連ソースコード](https://github.com/ageron/handson-ml/)
 # 松尾研究室の DeepLearning 演習
+## 自宅PCで演習する手順
+### 起動の手順
+停止していたコンテナを起動する。そのためにはコンテナID が必要なので、
+```
+$ docker ps -a
+```
+で、コンテナIDを表示させる。その後、
+```
+$ docker start （コンテナID）
+```
+とするとコンテナが起動する。次に、教材の Jupyter notebook を開く。そのためには、ウェブブラウザの URL に"localhost:8888" と入力する。その結果、Jupyter notebook のログイン画面になる。現状ではログインするのにトークンが必要。トークンは Jupyter notebook の起動時のログから確認できる。起動時のログを見るために、
+```
+$ docker exec -it （コンテナID） /bin/bash
+```
+で、コンテナ内の bash を起動する。そのターミナル画面で
+```
+$ jupyter notebook list
+```
+とすると、トークンが表示される。トークンの値の部分だけをコピーし、jupyter notebook ログイン画面のパスワード欄に貼り付け、ログインボタンを押すとログインできる。
+
+コンテナの workspace ディレクトリがホストOSのディレクトリにマッピングされているので、jupyter notebook 内で workspace ディレクトリを開くと、そこに一連の教材が置いてある。対象の jypyter notebook をクリックすると、教材内容が表示される。
+### 終了の手順
+教材の jupyter notebook を保存(save)する。（自動保存機能が動いているっぽいので、途中までは保存されているはず）
+教材右上の「logout」ボタンを押す。すると、その教材を終了するので、そのタブを閉じる。
+
+最後に、jupyter notebook を起動した画面に戻り、「Quit」ボタンを押す。
+そして、コンテナを停止させる。
+```
+$ docker stop （コンテナID）
+```
+
+
+## 各回での疑問点
 方針として、まず一通り最後まですすめる。途中わからないところは2周めに解決するようにする。そのために、わからないところリストを作りながらすすめる。
 ## 第2回講義
 1. numpy の配列：集約演算の axis
