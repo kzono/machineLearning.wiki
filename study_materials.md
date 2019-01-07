@@ -11,3 +11,8 @@
     1. [書籍関連ソースコード](https://github.com/oreilly-japan/deep-learning-from-scratch-2/)
  1. [scikit-learnとTensorFlowによる実践機械学習](https://www.amazon.co.jp/scikit-learnとTensorFlowによる実践機械学習-Aurélien-Géron/dp/4873118344/)
     1. [書籍関連ソースコード](https://github.com/ageron/handson-ml/)
+# 松尾研究室の DeepLearning 演習
+方針として、まず一通り最後まですすめる。途中わからないところは2周めに解決するようにする。そのために、わからないところリストを作りながらすすめる。
+## 2章
+1. numpy の配列：集約演算の axis
+1. numpy の配列:行列積・テンソル積（matmul (dot), tensordot, einsum）
