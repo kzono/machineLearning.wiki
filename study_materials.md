@@ -18,4 +18,4 @@
 1. numpy の配列:行列積・テンソル積（matmul (dot), tensordot, einsum）
 ## 第3回演習
 1. einsum(アインシュタインの縮約）
-1. zzzz
+1. エディントンのイプシロン(レヴィ=チヴィタ記号)
