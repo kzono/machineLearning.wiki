@@ -17,5 +17,5 @@
 1. numpy の配列：集約演算の axis
 1. numpy の配列:行列積・テンソル積（matmul (dot), tensordot, einsum）
 ## 第3回演習
-1. xxx
+1. einsum(アインシュタインの縮約）
 1. zzzz
