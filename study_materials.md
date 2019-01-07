@@ -19,3 +19,5 @@
 ## 第3回演習
 1. einsum(アインシュタインの縮約）
 1. エディントンのイプシロン(レヴィ=チヴィタ記号)
+## 第5回演習
+1. Tensorboardの.show_graph(sess.graph) 
