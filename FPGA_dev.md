@@ -18,3 +18,4 @@ CPU向けライブラリとして
  * [PetaLinux ツール](https://japan.xilinx.com/products/design-tools/embedded-software/petalinux-sdk.html)
  * [PetaLinux - インストレーション ファイル - 2018.3 ](https://japan.xilinx.com/support/download/index.html/content/xilinx/ja/downloadNav/embedded-design-tools.html)
  * [Ultra96 BSP](https://japan.xilinx.com/member/forms/download/xef.html?filename=xilinx-ultra96-reva-v2018.3-final.bsp)
+ * [PetaLinux Tools Documentation Reference Guide UG1144](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2018_2/ug1144-petalinux-tools-reference-guide.pdf)
