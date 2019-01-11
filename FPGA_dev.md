@@ -7,7 +7,8 @@ FPGA で DeepLearning しようと思ったのは、Embedded Technology 2018 で
 
 組込み向けFPGAなライブラリとしては、
  * [LeapMind の Blue-oil](https://github.com/blue-oil/blueoil)
- * [Guiness](https://github.com/HirokiNakahara/GUINNESS) * Sony の nnabra
+ * [Guiness](https://github.com/HirokiNakahara/GUINNESS)
+ * Sony の nnabra
 
 CPU向けライブラリとして
  * [sony の nnabla](https://nnabla.org/ja/)
