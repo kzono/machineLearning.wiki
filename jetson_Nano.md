@@ -23,3 +23,5 @@ ubuntu 18.04 はデフォルトでは exFAT に対応していない。exFAT を
 $ sudo apt install exfat-fuse exfat-utils
 ```
 を実行する。
+## etcher
+Ubuntu で SDカードにイメージファイルを書き込むツールとして、etcher を使った。
