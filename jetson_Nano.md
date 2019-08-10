@@ -29,7 +29,7 @@ $ sudo apt install exfat-fuse exfat-utils
 を実行する。
 ## etcher
 Ubuntu で SDカードにイメージファイルを書き込むツールとして、etcher を使った。
--[etcher](https://www.balena.io/etcher/)
+ - [etcher](https://www.balena.io/etcher/)
 ## USB-WiFiアダプタ archer T2U Nano
 このアダプタは、5GHz と 2.4GHz を使う IEE802.11ac に対応している。
 これを Ubuntu 18.04 LTS で使用するには、デバイスドライバをインストールする必要がある。
