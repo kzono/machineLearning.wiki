@@ -14,8 +14,10 @@ NVIDIA が提供している JetCard という SDカードイメージを使う�
 
 ## SDカードのフォーマット
 |規格|サイズ|フォーマット|
+|---|---|---|
 |SDHC|8GB-32GB|FAT32|
 |SDXC|32GB-|exFAT|
+
 ubuntu 18.04 はデフォルトでは exFAT に対応していない。exFAT を読み書きするには
 ```
 $ sudo apt install exfat-fuse exfat-utils
