@@ -35,6 +35,7 @@ Ubuntu で SDカードにイメージファイルを書き込むツールとし�
 このアダプタは、5GHz と 2.4GHz を使う IEE802.11ac に対応している。
 
 Ubuntu で使えた実績があるようなので、アキバのヨドバシで購入。
+ - [Jetson Nano で TP-LINK Archer T2U Nano を使う](https://qiita.com/daisuzu_/items/8d6913f3bda1b7434526)
  - [tp-link Archer T2U Nano AC600をLinuxで使う方法](https://yaplog.jp/shizuka2/archive/256)
  - [Raspberry PiでArcher T1U (5GHz USB無線LAN)をセットアップする方法【最速5分】](https://iot-plus.net/make/raspi/setup-5ghz-usb-wifi-archer-t1u/)
 
