@@ -31,6 +31,12 @@ $ sudo apt install exfat-fuse exfat-utils
 Ubuntu で SDカードにイメージファイルを書き込むツールとして、etcher を使った。
  - [etcher](https://www.balena.io/etcher/)
 ## USB-WiFiアダプタ archer T2U Nano
+[AC600 ナノ 無線LAN子機 Archer T2U Nano](https://www.tp-link.com/jp/home-networking/adapter/archer-t2u-nano/)
 このアダプタは、5GHz と 2.4GHz を使う IEE802.11ac に対応している。
+
+Ubuntu で使えた実績があるようなので、アキバのヨドバシで購入。
+ - [tp-link Archer T2U Nano AC600をLinuxで使う方法](https://yaplog.jp/shizuka2/archive/256)
+ - [Raspberry PiでArcher T1U (5GHz USB無線LAN)をセットアップする方法【最速5分】](https://iot-plus.net/make/raspi/setup-5ghz-usb-wifi-archer-t1u/)
+
 これを Ubuntu 18.04 LTS で使用するには、デバイスドライバをインストールする必要がある。
 ソースコードをダウンロードしてビルドする。
