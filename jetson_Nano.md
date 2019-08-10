@@ -7,3 +7,17 @@
 * [NVIDIA JETSON NANO 開発者キットを動かすのに必要なもの](https://denor.jp/nvidia-jetson-nano-%e9%96%8b%e7%99%ba%e8%80%85%e3%82%ad%e3%83%83%e3%83%88%e3%82%92%e5%8b%95%e3%81%8b%e3%81%99%e3%81%ae%e3%81%ab%e5%bf%85%e8%a6%81%e3%81%aa%e3%82%82%e3%81%ae)
 * [【JetCardを使えば一瞬】NVIDIA Jetson Nanoセットアップ [2019年7月版]](https://qiita.com/tomo_makes/items/859c4f8aa71d3209d591)
 * [Jetson Nano関係のTIPSまとめ](https://qiita.com/karaage0703/items/b14c249aa33112669ee4)
+# Getting Started
+NVIDIA が提供している JetCard という SDカードイメージを使うと、Jetson nano で Ubuntu が動くらしい。
+
+## JetCardのイメージファイル
+
+## SDカードのフォーマット
+|規格|サイズ|フォーマット|
+|SDHC|8GB-32GB|FAT32|
+|SDXC|32GB-|exFAT|
+ubuntu 18.04 はデフォルトでは exFAT に対応していない。exFAT を読み書きするには
+```
+$ sudo apt install exfat-fuse exfat-utils
+```
+を実行する。
