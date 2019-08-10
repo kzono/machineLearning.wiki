@@ -8,6 +8,10 @@
 * [【JetCardを使えば一瞬】NVIDIA Jetson Nanoセットアップ [2019年7月版]](https://qiita.com/tomo_makes/items/859c4f8aa71d3209d591)
 * [Jetson Nano関係のTIPSまとめ](https://qiita.com/karaage0703/items/b14c249aa33112669ee4)
 # Getting Started
+基本的には上記の参考URLの通りに進めればよい。
+引っかかったのは以下の２点。
+ + Sandisk micro SDXC カード EVO Plus へのイメージファイルの書き込み
+ + USB-WiFiアダプタ archer T2U Nano
 NVIDIA が提供している JetCard という SDカードイメージを使うと、Jetson nano で Ubuntu が動くらしい。
 
 ## JetCardのイメージファイル
@@ -25,3 +29,8 @@ $ sudo apt install exfat-fuse exfat-utils
 を実行する。
 ## etcher
 Ubuntu で SDカードにイメージファイルを書き込むツールとして、etcher を使った。
+
+## USB-WiFiアダプタ archer T2U Nano
+このアダプタは、5GHz と 2.4GHz を使う IEE802.11ac に対応している。
+これを Ubuntu 18.04 LTS で使用するには、デバイスドライバをインストールする必要がある。
+ソースコードをダウンロードしてビルドする。
