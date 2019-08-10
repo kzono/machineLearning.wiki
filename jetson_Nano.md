@@ -11,7 +11,7 @@
 NVIDIA が提供している JetCard という SDカードイメージを使うと、Jetson nano で Ubuntu が動くらしい。
 
 ## JetCardのイメージファイル
-[JetCard のイメージファイル](https://drive.google.com/file/d/1wXD1CwtxiH5Mz4uSmIZ76fd78zDQltW_/view)
+[JetCard のイメージファイル　jetcard_v0p0p0.zip](https://drive.google.com/file/d/1wXD1CwtxiH5Mz4uSmIZ76fd78zDQltW_/view)
 ## SDカードのフォーマット
 |規格|サイズ|フォーマット|
 |---|---|---|
