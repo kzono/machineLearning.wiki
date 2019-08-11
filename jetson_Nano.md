@@ -41,3 +41,5 @@ Ubuntu で使えた実績があるようなので、アキバのヨドバシで�
 
 これを Ubuntu 18.04 LTS で使用するには、デバイスドライバをインストールする必要がある。
 ソースコードをダウンロードしてビルドする。
+## VNC
+ - [Jetson Nanoにリモートデスクトップ(VNC)環境を用意する](https://qiita.com/iwatake2222/items/a3bd8d0527dec431ef0f)
