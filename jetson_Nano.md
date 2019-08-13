@@ -44,3 +44,10 @@ Ubuntu で使えた実績があるようなので、アキバのヨドバシで�
 ## VNC
 デフォルトだと、解像度が 640x480 とかなり低い。 /etc/X11/xorg.conf を修正すると変更できる。
  - [Jetson Nanoにリモートデスクトップ(VNC)環境を用意する](https://qiita.com/iwatake2222/items/a3bd8d0527dec431ef0f)
+## darknet + YOLOv3
+下記URLを参考に、無事にYOLOv3 を動かすことができた。
+ - [【物体検出】vol.2 ：YOLOv3をNVIDIA Jetson Nanoで動かす](https://www.nakasha.co.jp/future/ai/vol2_yolov3nvidia_jetson_nano.html)
+ - [FPGAの部屋 YOLOv2 をやってみた](http://marsee101.blog.fc2.com/blog-entry-4122.html)
+ - [YOLOv2のリアルタイム物体検出をTensorFlowとPythonで実装する方法](https://ai-coordinator.jp/yolov2-tensorflow-python)
+ - [YOLO: Real-Time Object Detection](https://pjreddie.com/darknet/yolo/)
+ - [画像の認識 〜 Yolo](https://qiita.com/Kumapapa2012/items/dcbf34a04df5a6557a67)
